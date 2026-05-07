@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "wildlands",
+  "version": "1.0.0",
+  "name": "Wildlands",
+  "description": "Adds new biomes, structures and advancements to Minecraft!",
+  "authors": ["WildlandsDev"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/wildlands/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.wildlands.mod.WildlandsMod"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}

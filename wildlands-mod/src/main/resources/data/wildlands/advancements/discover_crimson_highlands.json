@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {"id": "minecraft:crimson_stem"},
+    "title": {"translate": "advancement.wildlands.crimson_highlands.title"},
+    "description": {"translate": "advancement.wildlands.crimson_highlands.description"},
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "wildlands:root",
+  "criteria": {
+    "in_biome": {
+      "trigger": "minecraft:located_in_biome",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "biome": "wildlands:crimson_forest_highlands"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

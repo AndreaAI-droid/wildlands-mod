@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {"id": "minecraft:obsidian"},
+    "title": {"translate": "advancement.wildlands.obsidian_desert.title"},
+    "description": {"translate": "advancement.wildlands.obsidian_desert.description"},
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "wildlands:root",
+  "criteria": {
+    "in_biome": {
+      "trigger": "minecraft:located_in_biome",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "biome": "wildlands:obsidian_desert"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

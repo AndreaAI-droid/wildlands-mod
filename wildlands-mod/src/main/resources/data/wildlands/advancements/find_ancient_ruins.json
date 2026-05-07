@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {"id": "minecraft:chiseled_stone_bricks"},
+    "title": {"translate": "advancement.wildlands.ancient_ruins.title"},
+    "description": {"translate": "advancement.wildlands.ancient_ruins.description"},
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "wildlands:discover_crimson_highlands",
+  "criteria": {
+    "find_ruins": {
+      "trigger": "minecraft:located_in_structure",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "structure": "wildlands:ancient_kingdom_ruins"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

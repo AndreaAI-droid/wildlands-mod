@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {"id": "minecraft:enchanted_book"},
+    "title": {"translate": "advancement.wildlands.sorcerer_tower.title"},
+    "description": {"translate": "advancement.wildlands.sorcerer_tower.description"},
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "wildlands:discover_obsidian_desert",
+  "criteria": {
+    "find_tower": {
+      "trigger": "minecraft:located_in_structure",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "structure": "wildlands:dark_sorcerer_tower"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

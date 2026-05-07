@@ -1,0 +1,37 @@
+{
+  "advancement.wildlands.root.title": "The Wildlands",
+  "advancement.wildlands.root.description": "Explore new biomes and structures of the world",
+
+  "advancement.wildlands.crimson_highlands.title": "Crimson Highlands",
+  "advancement.wildlands.crimson_highlands.description": "Discover the Crimson Forest Highlands",
+
+  "advancement.wildlands.crystal_plains.title": "Crystal Prairie",
+  "advancement.wildlands.crystal_plains.description": "Step onto the shimmering Crystal Plains",
+
+  "advancement.wildlands.spectral_swamp.title": "The Spectral Swamp",
+  "advancement.wildlands.spectral_swamp.description": "Enter the mysterious Spectral Swamp",
+
+  "advancement.wildlands.obsidian_desert.title": "Obsidian Desert",
+  "advancement.wildlands.obsidian_desert.description": "Survive the scorching Obsidian Desert",
+
+  "advancement.wildlands.eternal_tundra.title": "The Eternal Tundra",
+  "advancement.wildlands.eternal_tundra.description": "Explore the frozen Eternal Tundra",
+
+  "advancement.wildlands.ancient_ruins.title": "Ancient Kingdom Ruins",
+  "advancement.wildlands.ancient_ruins.description": "Find the ruins of a lost civilization",
+
+  "advancement.wildlands.sorcerer_tower.title": "The Sorcerer's Tower",
+  "advancement.wildlands.sorcerer_tower.description": "Locate the fearsome Dark Sorcerer's Tower",
+
+  "advancement.wildlands.crystal_temple.title": "Crystal Temple",
+  "advancement.wildlands.crystal_temple.description": "Discover the ancient Crystalline Temple",
+
+  "advancement.wildlands.master_explorer.title": "Master Explorer",
+  "advancement.wildlands.master_explorer.description": "Visit all Wildlands biomes and earn 500 experience points",
+
+  "biome.wildlands.crimson_forest_highlands": "Crimson Forest Highlands",
+  "biome.wildlands.crystal_plains": "Crystal Plains",
+  "biome.wildlands.spectral_swamp": "Spectral Swamp",
+  "biome.wildlands.obsidian_desert": "Obsidian Desert",
+  "biome.wildlands.eternal_tundra": "Eternal Tundra"
+}

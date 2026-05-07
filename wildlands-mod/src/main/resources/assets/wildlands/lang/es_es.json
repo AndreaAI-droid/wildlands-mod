@@ -1,0 +1,37 @@
+{
+  "advancement.wildlands.root.title": "Las Wildlands",
+  "advancement.wildlands.root.description": "Explora los nuevos biomas y estructuras del mundo",
+
+  "advancement.wildlands.crimson_highlands.title": "Tierras Carmesí",
+  "advancement.wildlands.crimson_highlands.description": "Descubre las Tierras Altas del Bosque Carmesí",
+
+  "advancement.wildlands.crystal_plains.title": "Pradera de Cristal",
+  "advancement.wildlands.crystal_plains.description": "Pisa las resplandecientes Llanuras de Cristal",
+
+  "advancement.wildlands.spectral_swamp.title": "El Pantano de los Espectros",
+  "advancement.wildlands.spectral_swamp.description": "Adéntrate en el misterioso Pantano Espectral",
+
+  "advancement.wildlands.obsidian_desert.title": "Desierto de Obsidiana",
+  "advancement.wildlands.obsidian_desert.description": "Sobrevive en el abrasador Desierto de Obsidiana",
+
+  "advancement.wildlands.eternal_tundra.title": "La Tundra Eterna",
+  "advancement.wildlands.eternal_tundra.description": "Explora la helada Tundra Eterna",
+
+  "advancement.wildlands.ancient_ruins.title": "Ruinas del Antiguo Reino",
+  "advancement.wildlands.ancient_ruins.description": "Encuentra las ruinas de una civilización perdida",
+
+  "advancement.wildlands.sorcerer_tower.title": "La Torre del Hechicero",
+  "advancement.wildlands.sorcerer_tower.description": "Localiza la temible Torre del Hechicero Oscuro",
+
+  "advancement.wildlands.crystal_temple.title": "Templo de Cristal",
+  "advancement.wildlands.crystal_temple.description": "Descubre el antiguo Templo Cristalino",
+
+  "advancement.wildlands.master_explorer.title": "Maestro Explorador",
+  "advancement.wildlands.master_explorer.description": "Visita todos los biomas de las Wildlands y desbloquea 500 puntos de experiencia",
+
+  "biome.wildlands.crimson_forest_highlands": "Tierras Altas del Bosque Carmesí",
+  "biome.wildlands.crystal_plains": "Llanuras de Cristal",
+  "biome.wildlands.spectral_swamp": "Pantano Espectral",
+  "biome.wildlands.obsidian_desert": "Desierto de Obsidiana",
+  "biome.wildlands.eternal_tundra": "Tundra Eterna"
+}

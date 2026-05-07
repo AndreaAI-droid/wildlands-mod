@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {"id": "minecraft:amethyst_block"},
+    "title": {"translate": "advancement.wildlands.crystal_temple.title"},
+    "description": {"translate": "advancement.wildlands.crystal_temple.description"},
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "wildlands:discover_crystal_plains",
+  "criteria": {
+    "find_temple": {
+      "trigger": "minecraft:located_in_structure",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "structure": "wildlands:crystal_temple"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
